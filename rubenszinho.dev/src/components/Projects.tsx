@@ -27,18 +27,17 @@ export const Projects: React.FC = () => {
   const MEDIA_BASE = import.meta.env.VITE_MEDIA_BASE_URL || 'https://media.rubenszinho.dev';
 
   const projects: Project[] = [
-    // Founded Organizations
     {
       id: 1,
       name: "Rubrion",
       logoSrc: "/logo-rubrion.svg",
-      description: "AI-powered SaaS platforms for business automation, visibility optimization, and intelligent scaling.",
+      description: "Software studio: custom software and AI agents on the client's own infrastructure, plus our own SaaS and open-source libraries.",
       highlights: [
-        "AI-Driven SaaS with intelligent automation and self-hosted AI agents.",
-        "SEO & AEO tools for traditional and AI-powered search engines."
+        "Rubry agent platform, EdgeLetter, CurriClean and Gestus, all on Cloudflare.",
+        "Open-source agent libraries published on npm."
       ],
       links: {
-        github: "https://github.com/rubrion/rubrion-web-client",
+        github: "https://github.com/rubrion",
         website: "https://rubrion.ai"
       },
       type: 'founded'
@@ -58,25 +57,152 @@ export const Projects: React.FC = () => {
       },
       type: 'founded'
     },
-    // Rubrion Projects
     {
       id: 3,
-      name: "Engage Hub (Raia Group)",
+      name: "Rubry",
       organization: "Rubrion",
-      logoSrc: `${MEDIA_BASE}/partners/raia.svg`,
-      description: "Open-source headless CMS with LLM-powered content generation and multi-tenant architecture.",
+      logoSrc: "https://rubrion.ai/logos/rubry.svg",
+      description: "Your own AI agent, on your infrastructure: a platform to build, test and share agents, with an Agent Hub and Android/iOS apps.",
       highlights: [
-        "Multi-tenant white-label with i18n and customizable themes.",
-        "First whitelabel for Raia Group, generic at engage-hub.rubrion.ai."
+        "Cloudflare Workers, Mastra and Workers AI, with prepaid credit and Stripe.",
+        "Open-source template to deploy your own agents."
       ],
       links: {
-        github: "https://github.com/rubrion/engage-hub-business",
-        website: "https://grupo-raia.org"
+        github: "https://github.com/rubrion/rubry",
+        website: "https://rubry.ai"
       },
       type: 'work'
     },
     {
       id: 4,
+      name: "Agent libraries: mastra-cloudflare & Beholder",
+      organization: "Rubrion",
+      logoSrc: "/logo-rubrion.svg",
+      description: "Open-source npm packages for running AI agents on Cloudflare and putting an assistant inside any app.",
+      highlights: [
+        "Mastra agents behind an OpenAI-compatible server, with D1 memory and tools.",
+        "Beholder: agent Worker, gateway with budgets, and a React chat."
+      ],
+      links: {
+        github: "https://github.com/rubrion/mastra-cloudflare",
+        website: "https://www.npmjs.com/org/rubrion"
+      },
+      type: 'open-source'
+    },
+    {
+      id: 5,
+      name: "EdgeLetter",
+      organization: "Rubrion",
+      logoSrc: "https://edgeletter.blog/favicon.svg",
+      description: "Self-serve newsletter and blog platform: anyone gets a blog and a newsletter on their own address.",
+      highlights: [
+        "One Worker with Astro SSR, D1, R2, Queues and Resend.",
+        "Stripe plans and custom domains through Cloudflare for SaaS."
+      ],
+      links: {
+        github: "https://github.com/rubrion/edgeletter",
+        website: "https://edgeletter.blog"
+      },
+      type: 'open-source'
+    },
+    {
+      id: 6,
+      name: "CurriClean",
+      organization: "Rubrion",
+      logoSrc: "https://curriclean.com/brand/curriclean-mark-tight.png",
+      description: "AI job-search assistant: CV fit score, gaps, tailored CV and interview questions, plus an application board.",
+      highlights: [
+        "Hono API with D1, KV and Workers AI; Next.js 16 on Workers.",
+        "The CV is never stored; free daily credit and Stripe packs."
+      ],
+      links: {
+        github: "https://github.com/rubrion/curriclean",
+        website: "https://curriclean.com"
+      },
+      type: 'open-source'
+    },
+    {
+      id: 7,
+      name: "Gestus",
+      organization: "Rubrion",
+      logoSrc: "https://gestus.app.br/vendor/marca/gestus-simbolo.svg",
+      description: "The architect's AI: remembers deadlines, checks drawings against rules and the brief, organises phases and hours.",
+      highlights: [
+        "Five Workers: Hono API on D1, Mastra assistant, Astro + React app, admin, site.",
+        "Android app and Playwright end-to-end tests with accessibility checks."
+      ],
+      links: {
+        website: "https://gestus.app.br"
+      },
+      type: 'work'
+    },
+    {
+      id: 8,
+      name: "Colmeia (agribusiness AI agents)",
+      organization: "MT2 Data",
+      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
+      description: "Multi-tenant platform of AI agents that answer farm decisions over WhatsApp for large agribusiness groups.",
+      highlights: [
+        "11 Cloudflare Workers plus agent services, behind Tunnel and Access.",
+        "Integrated with John Deere Operations Center, Syngenta Cropwise, Solinftec and Protheus ERP."
+      ],
+      type: 'work'
+    },
+    {
+      id: 9,
+      name: "Dexco Production Planner",
+      organization: "MT2 Data",
+      logoSrc: `${MEDIA_BASE}/partners/dexco.svg`,
+      description: "Production-planning platform that schedules orders against plant capacity, seller quotas and client limits.",
+      highlights: [
+        "Linear-programming optimizer (PuLP/CBC) with FastAPI, Celery and PostgreSQL.",
+        "Drag-and-drop React planner with role-based access."
+      ],
+      type: 'work'
+    },
+    {
+      id: 10,
+      name: "Vizionari: forecasting for Mercedes-Benz & Gerdau",
+      organization: "MT2 Data",
+      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
+      description: "White-label forecasting product: demand and market forecasts moved off Shiny onto React and Cloudflare Workers.",
+      highlights: [
+        "R forecast engines (82 models across 15 sectors for Gerdau).",
+        "Asynchronous R scenario-simulation service for what-if shocks."
+      ],
+      links: {
+        website: "https://vizionari.ai"
+      },
+      type: 'work'
+    },
+    {
+      id: 11,
+      name: "MT2 Datalake API",
+      organization: "MT2 Data",
+      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
+      description: "OAuth2 API gateway serving a 2,487-series economic data lake to enterprise clients, by subscription.",
+      highlights: [
+        "Cloudflare Workers, R2 and KV, synced hourly by Airflow.",
+        "Admin dashboard behind Zero Trust and a read-only data assistant."
+      ],
+      type: 'work'
+    },
+    {
+      id: 12,
+      name: "GEO Brand Monitor",
+      logoSrc: "https://geobrandmonitor.com/favicon.ico",
+      description: "Tracks how brands appear in AI search and chat answers, with scheduled reports.",
+      highlights: [
+        "FastAPI, SQLModel and PostgreSQL with pgvector; Next.js 16 frontend.",
+        "Runs on Google Cloud Run with Cloud SQL and Pub/Sub."
+      ],
+      links: {
+        website: "https://geobrandmonitor.com"
+      },
+      type: 'work'
+    },
+    {
+      id: 13,
       name: "Bioexame Website & Portal",
       organization: "Rubrion",
       logoSrc: `${MEDIA_BASE}/partners/bioexame.png`,
@@ -92,23 +218,7 @@ export const Projects: React.FC = () => {
       type: 'work'
     },
     {
-      id: 5,
-      name: "Bioexame Training Platform",
-      organization: "Rubrion",
-      logoSrc: `${MEDIA_BASE}/partners/bioexame.png`,
-      description: "Moodle-based clinical lab training platform for LGPD compliance.",
-      highlights: [
-        "Customized Moodle for clinical laboratory training.",
-        "Supports LGPD compliance through structured internal training."
-      ],
-      links: {
-        github: "https://github.com/rubrion/moodle-server",
-        website: "https://treinamento.bioexame.org"
-      },
-      type: 'work'
-    },
-    {
-      id: 6,
+      id: 14,
       name: "MVM WARROOM",
       organization: "Rubrion",
       logoSrc: `${MEDIA_BASE}/partners/mvm.png`,
@@ -119,9 +229,9 @@ export const Projects: React.FC = () => {
       ],
       type: 'work'
     },
-    // MonDesa Projects
+    // MonDesa Projects,
     {
-      id: 7,
+      id: 15,
       name: "Fire Risk Predictor",
       organization: "MonDesa",
       logoSrc: `${MEDIA_BASE}/partners/mondesa.png`,
@@ -136,35 +246,11 @@ export const Projects: React.FC = () => {
       },
       type: 'work'
     },
-    // Work Projects
+    // Work Projects,
     {
-      id: 8,
-      name: "Dexco Logistics Optimizer",
-      organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/dexco.svg`,
-      description: "Industrial data platform with time-series models and priority algorithms.",
-      highlights: [
-        "Kanban-like platform with RBAC for directors, sellers, and drivers.",
-        "CI/CD with serverless approach and bare-metal fallback."
-      ],
-      type: 'work'
-    },
-    {
-      id: 9,
-      name: "Vizionari.ai",
-      organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
-      description: "AI-native analysis platform with Jupyter-style notebooks and LLM agents.",
-      highlights: [
-        "Jupyter-style notebooks combined with LLM agents.",
-        "Zero-downtime serverless deployment."
-      ],
-      type: 'work'
-    },
-    {
-      id: 10,
+      id: 16,
       name: "Rogues Ecosystem",
-      organization: "Prisma Tech",
+      organization: "Magical (formerly Prisma Tech)",
       logoSrc: `${MEDIA_BASE}/partners/rogues.png`,
       description: "NFT marketplace with hybrid authentication and on-chain staking.",
       highlights: [
@@ -177,9 +263,9 @@ export const Projects: React.FC = () => {
       type: 'work'
     },
     {
-      id: 11,
+      id: 17,
       name: "FinanSafe",
-      organization: "Prisma Tech",
+      organization: "Magical (formerly Prisma Tech)",
       logoSrc: `${MEDIA_BASE}/partners/finansafe.png`,
       description: "Full-stack financial planning platform with recurring payments.",
       highlights: [
@@ -192,7 +278,7 @@ export const Projects: React.FC = () => {
       type: 'work'
     },
     {
-      id: 12,
+      id: 18,
       name: "BTG TRADER",
       organization: "BTG Pactual",
       logoSrc: `${MEDIA_BASE}/partners/btg.png`,
@@ -207,7 +293,7 @@ export const Projects: React.FC = () => {
       type: 'work'
     },
     {
-      id: 13,
+      id: 19,
       name: "Zenith Probe Tracker",
       organization: "Zenith Aerospace",
       logoSrc: `${MEDIA_BASE}/partners/zenith.png`,
