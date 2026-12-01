@@ -3,30 +3,32 @@ import { Box, Container, Typography, Grid, Paper, useTheme } from '@mui/material
 import { motion } from 'framer-motion';
 
 import {
-  SiGo,
-  SiTypescript,
-  SiKubernetes,
-  SiDocker,
-  SiTerraform,
-  SiGithubactions,
   SiAmazon,
-  SiReact,
-  SiVite,
-  SiFlutter,
-  SiGin,
-  SiFastapi,
-  SiPython,
-  SiRailway,
+  SiAstro,
+  SiCapacitor,
+  SiCelery,
   SiCloudflare,
-  SiSupabase,
+  SiDocker,
+  SiFastapi,
+  SiFlutter,
+  SiGithubactions,
+  SiGo,
+  SiGooglecloud,
+  SiHono,
+  SiKubernetes,
   SiNestjs,
   SiNextdotjs,
+  SiPostgresql,
+  SiPython,
+  SiR,
+  SiRailway,
+  SiReact,
   SiTailwindcss,
-  SiHono,
-  SiBun
+  SiTerraform,
+  SiTypescript
 } from "react-icons/si";
 
-import { CloudQueue } from '@mui/icons-material';
+import { CloudQueue, SmartToy } from '@mui/icons-material';
 
 interface SkillCategory {
   title: string;
@@ -48,36 +50,41 @@ export const Skills: React.FC = () => {
     {
       title: 'Languages',
       skills: [
-        { name: 'Go', icon: <SiGo size={iconSize} color={iconColor} /> },
         { name: 'TypeScript', icon: <SiTypescript size={iconSize} color={iconColor} /> },
+        { name: 'Go', icon: <SiGo size={iconSize} color={iconColor} /> },
         { name: 'Python', icon: <SiPython size={iconSize} color={iconColor} /> },
+        { name: 'R', icon: <SiR size={iconSize} color={iconColor} /> },
+        { name: 'SQL', icon: <SiPostgresql size={iconSize} color={iconColor} /> },
       ]
     },
     {
-      title: 'Backend',
+      title: 'Backend & AI',
       skills: [
-        { name: 'Bun', icon: <SiBun size={iconSize} color={iconColor} /> },
         { name: 'Hono', icon: <SiHono size={iconSize} color={iconColor} /> },
-        { name: 'NestJS', icon: <SiNestjs size={iconSize} color={iconColor} /> },
         { name: 'FastAPI', icon: <SiFastapi size={iconSize} color={iconColor} /> },
-        { name: 'Gin', icon: <SiGin size={iconSize} color={iconColor} /> },
+        { name: 'NestJS', icon: <SiNestjs size={iconSize} color={iconColor} /> },
+        { name: 'Celery', icon: <SiCelery size={iconSize} color={iconColor} /> },
+        { name: 'Mastra', icon: <SmartToy sx={{ fontSize: iconSize, color: iconColor }} /> },
+        { name: 'Workers AI', icon: <SiCloudflare size={iconSize} color={iconColor} /> },
       ]
     },
     {
-      title: 'Frontend',
+      title: 'Frontend & mobile',
       skills: [
-        { name: 'Next.js', icon: <SiNextdotjs size={iconSize} color={iconColor} /> },
         { name: 'React', icon: <SiReact size={iconSize} color={iconColor} /> },
-        { name: 'Vite', icon: <SiVite size={iconSize} color={iconColor} /> },
-        { name: 'Flutter', icon: <SiFlutter size={iconSize} color={iconColor} /> },
+        { name: 'Next.js', icon: <SiNextdotjs size={iconSize} color={iconColor} /> },
+        { name: 'Astro', icon: <SiAstro size={iconSize} color={iconColor} /> },
         { name: 'Tailwind CSS', icon: <SiTailwindcss size={iconSize} color={iconColor} /> },
+        { name: 'Flutter', icon: <SiFlutter size={iconSize} color={iconColor} /> },
+        { name: 'Capacitor', icon: <SiCapacitor size={iconSize} color={iconColor} /> },
       ]
     },
     {
-      title: 'SRE & DevOps',
+      title: 'Platform & DevOps',
       skills: [
-        { name: 'Kubernetes', icon: <SiKubernetes size={iconSize} color={iconColor} /> },
+        { name: 'Cloudflare Workers', icon: <SiCloudflare size={iconSize} color={iconColor} /> },
         { name: 'Docker', icon: <SiDocker size={iconSize} color={iconColor} /> },
+        { name: 'Kubernetes', icon: <SiKubernetes size={iconSize} color={iconColor} /> },
         { name: 'Terraform', icon: <SiTerraform size={iconSize} color={iconColor} /> },
         { name: 'GitHub Actions', icon: <SiGithubactions size={iconSize} color={iconColor} /> },
       ]
@@ -86,9 +93,7 @@ export const Skills: React.FC = () => {
       title: 'Cloud',
       skills: [
         { name: 'Railway', icon: <SiRailway size={iconSize} color={iconColor} /> },
-        { name: 'Cloudflare', icon: <SiCloudflare size={iconSize} color={iconColor} /> },
-        { name: 'NeonDB', icon: <SiSupabase size={iconSize} color={iconColor} /> },
-        { name: 'Supabase', icon: <SiSupabase size={iconSize} color={iconColor} /> },
+        { name: 'Google Cloud', icon: <SiGooglecloud size={iconSize} color={iconColor} /> },
         { name: 'Azure', icon: <CloudQueue sx={{ fontSize: iconSize, color: iconColor }} /> },
         { name: 'AWS', icon: <SiAmazon size={iconSize} color={iconColor} /> },
       ]

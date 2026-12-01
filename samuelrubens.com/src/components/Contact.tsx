@@ -209,8 +209,8 @@ export const Contact: React.FC = () => {
               textAlign: 'center'
             }}
           >
-            Tem um projeto em mente ou interesse em colaborar em engenharia de plataforma, arquitetura de microsserviços ou soluções de deployment serverless?
-            Como fundador da Rubrion & MonDesa, sou especialista na abordagem "Railway + NeonDB = paraíso MVP" e modelos de desenvolvimento cooperativo.
+            Quer conversar sobre uma plataforma, um sistema de dados ou um agente de IA para a sua empresa? Mande uma mensagem abaixo.
+            Projetos para empresas passam pela Rubrion, o estúdio que fundei.
           </Typography>
 
           <Grid container spacing={4}>

@@ -22,15 +22,15 @@ export const Education: React.FC = () => {
       degree: "Bacharelado em Ciência da Computação",
       institution: "Universidade de São Paulo - USP",
       logoSrc: `${MEDIA_BASE}/misc/usp.png`,
-      period: "Mar 2023 - Presente",
-      description: "Atualmente cursando Ciência da Computação em uma das universidades mais prestigiosas da América Latina, com foco em sistemas distribuídos, algoritmos e estruturas de dados."
+      period: "2023 - 2026",
+      description: "Ciência da Computação na Universidade de São Paulo, em São Carlos, com foco em sistemas distribuídos, algoritmos e estruturas de dados."
     },
     {
       id: 2,
       degree: "Bacharelado em Engenharia de Computação",
       institution: "Universidade de São Paulo - USP",
       logoSrc: `${MEDIA_BASE}/misc/usp.png`,
-      period: "Mar 2020 - 2023",
+      period: "2021 - 2023",
       description: "Iniciei em Engenharia de Computação antes de transferir para Ciência da Computação. Completei disciplinas fundamentais em circuitos elétricos, arquitetura de computadores e sistemas digitais."
     },
     {

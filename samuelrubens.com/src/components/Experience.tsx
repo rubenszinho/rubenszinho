@@ -44,7 +44,7 @@ export const Experience: React.FC = () => {
       id: 2,
       role: "Engenheiro de Software Pleno",
       company: "Magical (antiga Prisma Tech)",
-      logoSrc: "/logos/magical.png",
+      logoSrc: "/logos/magical.svg",
       period: "Jun 2024 - Ago 2025",
       duration: "1 ano e 3 meses",
       location: "Remoto",

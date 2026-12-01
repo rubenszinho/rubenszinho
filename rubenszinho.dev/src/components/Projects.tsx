@@ -1,5 +1,5 @@
-import React, { useRef } from 'react';
-import { Box, Container, Typography, Card, CardContent, useTheme, Chip, IconButton, Stack } from '@mui/material';
+import React from 'react';
+import { Box, Container, Typography, Card, CardContent, useTheme, Chip } from '@mui/material';
 import { motion } from 'framer-motion';
 import * as lucideReact from 'lucide-react';
 
@@ -18,11 +18,11 @@ interface Project {
     playStore?: string;
   };
   type: 'founded' | 'work' | 'open-source';
+  group: 'founded' | 'rubrion' | 'mt2' | 'other';
 }
 
 export const Projects: React.FC = () => {
   const theme = useTheme();
-  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   const MEDIA_BASE = import.meta.env.VITE_MEDIA_BASE_URL || 'https://media.rubenszinho.dev';
 
@@ -40,7 +40,8 @@ export const Projects: React.FC = () => {
         github: "https://github.com/rubrion",
         website: "https://rubrion.ai"
       },
-      type: 'founded'
+      type: 'founded',
+      group: 'founded'
     },
     {
       id: 2,
@@ -55,7 +56,8 @@ export const Projects: React.FC = () => {
         github: "https://github.com/MonDesa/mondesa-web-client",
         website: "https://mondesa.org"
       },
-      type: 'founded'
+      type: 'founded',
+      group: 'founded'
     },
     {
       id: 3,
@@ -71,7 +73,8 @@ export const Projects: React.FC = () => {
         github: "https://github.com/rubrion/rubry",
         website: "https://rubry.ai"
       },
-      type: 'work'
+      type: 'work',
+      group: 'rubrion'
     },
     {
       id: 4,
@@ -87,13 +90,14 @@ export const Projects: React.FC = () => {
         github: "https://github.com/rubrion/mastra-cloudflare",
         website: "https://www.npmjs.com/org/rubrion"
       },
-      type: 'open-source'
+      type: 'open-source',
+      group: 'rubrion'
     },
     {
       id: 5,
       name: "EdgeLetter",
       organization: "Rubrion",
-      logoSrc: "https://edgeletter.blog/favicon.svg",
+      logoSrc: "/logos/edgeletter.svg",
       description: "Self-serve newsletter and blog platform: anyone gets a blog and a newsletter on their own address.",
       highlights: [
         "One Worker with Astro SSR, D1, R2, Queues and Resend.",
@@ -103,7 +107,8 @@ export const Projects: React.FC = () => {
         github: "https://github.com/rubrion/edgeletter",
         website: "https://edgeletter.blog"
       },
-      type: 'open-source'
+      type: 'open-source',
+      group: 'rubrion'
     },
     {
       id: 6,
@@ -119,7 +124,8 @@ export const Projects: React.FC = () => {
         github: "https://github.com/rubrion/curriclean",
         website: "https://curriclean.com"
       },
-      type: 'open-source'
+      type: 'open-source',
+      group: 'rubrion'
     },
     {
       id: 7,
@@ -134,7 +140,8 @@ export const Projects: React.FC = () => {
       links: {
         website: "https://gestus.app.br"
       },
-      type: 'work'
+      type: 'work',
+      group: 'rubrion'
     },
     {
       id: 8,
@@ -146,7 +153,8 @@ export const Projects: React.FC = () => {
         "11 Cloudflare Workers plus agent services, behind Tunnel and Access.",
         "Integrated with John Deere Operations Center, Syngenta Cropwise, Solinftec and Protheus ERP."
       ],
-      type: 'work'
+      type: 'work',
+      group: 'mt2'
     },
     {
       id: 9,
@@ -158,7 +166,8 @@ export const Projects: React.FC = () => {
         "Linear-programming optimizer (PuLP/CBC) with FastAPI, Celery and PostgreSQL.",
         "Drag-and-drop React planner with role-based access."
       ],
-      type: 'work'
+      type: 'work',
+      group: 'mt2'
     },
     {
       id: 10,
@@ -173,7 +182,8 @@ export const Projects: React.FC = () => {
       links: {
         website: "https://vizionari.ai"
       },
-      type: 'work'
+      type: 'work',
+      group: 'mt2'
     },
     {
       id: 11,
@@ -185,7 +195,8 @@ export const Projects: React.FC = () => {
         "Cloudflare Workers, R2 and KV, synced hourly by Airflow.",
         "Admin dashboard behind Zero Trust and a read-only data assistant."
       ],
-      type: 'work'
+      type: 'work',
+      group: 'mt2'
     },
     {
       id: 12,
@@ -199,7 +210,8 @@ export const Projects: React.FC = () => {
       links: {
         website: "https://geobrandmonitor.com"
       },
-      type: 'work'
+      type: 'work',
+      group: 'other'
     },
     {
       id: 13,
@@ -215,7 +227,8 @@ export const Projects: React.FC = () => {
         github: "https://github.com/rubrion/bioexame-web-client",
         website: "https://bioexame.org"
       },
-      type: 'work'
+      type: 'work',
+      group: 'rubrion'
     },
     {
       id: 14,
@@ -227,7 +240,8 @@ export const Projects: React.FC = () => {
         "Dashboard with GMV, orders, compliance, and store health metrics.",
         "OAuth 2.0 integration for TikTok Shop BR/US with Rocket.Chat."
       ],
-      type: 'work'
+      type: 'work',
+      group: 'rubrion'
     },
     // MonDesa Projects,
     {
@@ -244,7 +258,8 @@ export const Projects: React.FC = () => {
         github: "https://github.com/MonDesa/fire-risk-predictor",
         website: "https://frp.mondesa.org"
       },
-      type: 'work'
+      type: 'work',
+      group: 'founded'
     },
     // Work Projects,
     {
@@ -260,7 +275,8 @@ export const Projects: React.FC = () => {
       links: {
         website: "https://roguesnft.com"
       },
-      type: 'work'
+      type: 'work',
+      group: 'other'
     },
     {
       id: 17,
@@ -275,7 +291,8 @@ export const Projects: React.FC = () => {
       links: {
         website: "https://grupofinansafe.com.br"
       },
-      type: 'work'
+      type: 'work',
+      group: 'other'
     },
     {
       id: 18,
@@ -290,7 +307,8 @@ export const Projects: React.FC = () => {
       links: {
         playStore: "https://play.google.com/store/apps/details?id=com.btg.pactual.homebroker.mobile"
       },
-      type: 'work'
+      type: 'work',
+      group: 'other'
     },
     {
       id: 19,
@@ -305,7 +323,8 @@ export const Projects: React.FC = () => {
       links: {
         github: "https://github.com/zfrancisco-oss/probe-tracker"
       },
-      type: 'open-source'
+      type: 'open-source',
+      group: 'other'
     }
   ];
 
@@ -337,39 +356,16 @@ export const Projects: React.FC = () => {
     }
   };
 
-  const scroll = (direction: 'left' | 'right') => {
-    if (scrollContainerRef.current) {
-      const scrollAmount = 400;
-      const newScrollLeft = direction === 'left'
-        ? scrollContainerRef.current.scrollLeft - scrollAmount
-        : scrollContainerRef.current.scrollLeft + scrollAmount;
-      scrollContainerRef.current.scrollTo({
-        left: newScrollLeft,
-        behavior: 'smooth'
-      });
-    }
-  };
+  // Groups, in order: all cards are shown, nothing hides behind a carousel.
+  const groups: { key: Project['group']; title: string }[] = [
+    { key: 'founded', title: 'Founded: Rubrion and MonDesa' },
+    { key: 'rubrion', title: 'Rubrion: products and client work' },
+    { key: 'mt2', title: 'MT2 Data: enterprise systems' },
+    { key: 'other', title: 'Other work' },
+  ];
 
-  // Split projects into two rows
-  const row1 = projects.filter((_, index) => index % 2 === 0);
-  const row2 = projects.filter((_, index) => index % 2 === 1);
-
-  const renderProjectCard = (project: Project, index: number) => (
-    <Box
-      key={project.id}
-      sx={{
-        minWidth: { xs: 260, sm: 300, md: 340 },
-        maxWidth: { xs: 260, sm: 300, md: 340 },
-        flexShrink: 0,
-      }}
-    >
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.5, delay: index * 0.1 }}
-        style={{ height: '100%' }}
-      >
+  const renderProjectCard = (project: Project) => (
+    <Box key={project.id} sx={{ height: '100%' }}>
         <Card
           elevation={0}
           sx={{
@@ -378,11 +374,8 @@ export const Projects: React.FC = () => {
             flexDirection: 'column',
             border: `1px solid ${theme.palette.divider}`,
             backgroundColor: theme.palette.background.paper,
-            transition: 'transform 0.3s ease, box-shadow 0.3s ease',
-            '&:hover': {
-              transform: 'translateY(-5px)',
-              boxShadow: '0 10px 30px rgba(0,0,0,0.1)'
-            }
+            transition: 'border-color 0.2s ease',
+            '&:hover': { borderColor: theme.palette.primary.main }
           }}
         >
           <CardContent sx={{ p: 2, flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
@@ -515,7 +508,6 @@ export const Projects: React.FC = () => {
             )}
           </CardContent>
         </Card>
-      </motion.div>
     </Box>
   );
 
@@ -558,103 +550,29 @@ export const Projects: React.FC = () => {
               textAlign: 'center'
             }}
           >
-            A collection of projects I've founded, built, and contributed to throughout my career.
-            From platform engineering cooperatives to enterprise solutions.
+            Everything I've founded, built and contributed to, grouped by where it was done.
           </Typography>
 
-          {/* Carousel with Navigation Controls */}
-          <Box sx={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
-            {/* Left Navigation Arrow */}
-            <IconButton
-              onClick={() => scroll('left')}
-              sx={{
-                position: 'absolute',
-                left: { xs: -8, md: -24 },
-                zIndex: 2,
-                border: `1px solid ${theme.palette.divider}`,
-                backgroundColor: theme.palette.background.paper,
-                boxShadow: '0 2px 8px rgba(0,0,0,0.1)',
-                '&:hover': {
-                  backgroundColor: theme.palette.action.hover,
-                }
-              }}
-              aria-label="Scroll left"
-            >
-              <lucideReact.ChevronLeft size={20} />
-            </IconButton>
-
-            {/* Scrollable Carousel Container */}
-            <Box
-              ref={scrollContainerRef}
-              sx={{
-                overflowX: 'auto',
-                overflowY: 'hidden',
-                scrollbarWidth: 'none',
-                msOverflowStyle: 'none',
-                '&::-webkit-scrollbar': {
-                  display: 'none',
-                },
-                pb: 2,
-                mx: { xs: 4, md: 5 },
-              }}
-            >
-            <Stack spacing={2}>
-              {/* Row 1 */}
-              <Stack
-                direction="row"
-                spacing={2}
-                sx={{
-                  minWidth: 'max-content',
-                }}
-              >
-                {row1.map((project, index) => renderProjectCard(project, index * 2))}
-              </Stack>
-
-              {/* Row 2 */}
-              <Stack
-                direction="row"
-                spacing={2}
-                sx={{
-                  minWidth: 'max-content',
-                }}
-              >
-                {row2.map((project, index) => renderProjectCard(project, index * 2 + 1))}
-              </Stack>
-            </Stack>
-            </Box>
-
-            {/* Right Navigation Arrow */}
-            <IconButton
-              onClick={() => scroll('right')}
-              sx={{
-                position: 'absolute',
-                right: { xs: -8, md: -24 },
-                zIndex: 2,
-                border: `1px solid ${theme.palette.divider}`,
-                backgroundColor: theme.palette.background.paper,
-                boxShadow: '0 2px 8px rgba(0,0,0,0.1)',
-                '&:hover': {
-                  backgroundColor: theme.palette.action.hover,
-                }
-              }}
-              aria-label="Scroll right"
-            >
-              <lucideReact.ChevronRight size={20} />
-            </IconButton>
-          </Box>
-
-          {/* Scroll hint for mobile */}
-          <Typography
-            variant="caption"
-            sx={{
-              display: { xs: 'block', md: 'none' },
-              textAlign: 'center',
-              color: 'text.secondary',
-              mt: 2,
-            }}
-          >
-            Swipe to see more projects →
-          </Typography>
+          {groups.map(({ key, title }) => {
+            const items = projects.filter((p) => p.group === key);
+            if (!items.length) return null;
+            return (
+              <Box key={key} component="section" aria-labelledby={`projects-${key}`} sx={{ mt: 6 }}>
+                <Typography id={`projects-${key}`} variant="h5" component="h3" sx={{ fontWeight: 600, mb: 2 }}>
+                  {title}
+                </Typography>
+                <Box
+                  sx={{
+                    display: 'grid',
+                    gap: 2,
+                    gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' },
+                  }}
+                >
+                  {items.map(renderProjectCard)}
+                </Box>
+              </Box>
+            );
+          })}
         </motion.div>
       </Container>
     </Box>
