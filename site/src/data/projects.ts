@@ -299,6 +299,7 @@ export const projects: Project[] = [
   {
     slug: "geo-brand-monitor",
     name: { en: "GEO Brand Monitor", pt: "GEO Brand Monitor" },
+    organization: { en: "Rubrion (consultancy)", pt: "Rubrion (consultoria)" },
     logoSrc: "/logos/geobrandmonitor.png",
     darkLogoSrc: "/logos/geobrandmonitor-dark.png",
     colorLogo: true,
@@ -310,11 +311,11 @@ export const projects: Project[] = [
       en: ["FastAPI, SQLModel and PostgreSQL with pgvector; Next.js 16 frontend.", "Runs on Google Cloud Run with Cloud SQL and Pub/Sub."],
       pt: ["FastAPI, SQLModel e PostgreSQL com pgvector; frontend em Next.js 16.", "Roda no Google Cloud Run com Cloud SQL e Pub/Sub."],
     },
-    role: { en: "Engineering, delivery and AI search (GEO) strategy, Aug 2025 to Dec 2026", pt: "Engenharia, entrega e estratégia de busca com IA (GEO), ago 2025 a dez 2026" },
+    role: { en: "Consultancy through Rubrion, Aug 2025 to Dec 2026: engineering, delivery and AI search (GEO) strategy", pt: "Consultoria pela Rubrion, ago 2025 a dez 2026: engenharia, entrega e estratégia de busca com IA (GEO)" },
     stack: ["FastAPI", "SQLModel", "PostgreSQL", "pgvector", "Next.js", "Cloud Run", "Pub/Sub"],
     links: { website: "https://geobrandmonitor.com" },
     type: 'work',
-    group: 'other',
+    group: 'rubrion',
     image: "geobrandmonitor",
   },
   {
