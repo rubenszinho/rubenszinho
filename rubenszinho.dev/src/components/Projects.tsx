@@ -10,6 +10,10 @@ interface Project {
   organizationUrl?: string;
   logoSrc?: string;
   isWhiteLogo?: boolean;
+  /** Brand colours kept (no monochrome filter). */
+  colorLogo?: boolean;
+  /** A version of the logo for the dark theme. */
+  darkLogoSrc?: string;
   description: string;
   highlights: string[];
   links?: {
@@ -47,7 +51,7 @@ export const Projects: React.FC = () => {
       id: 2,
       name: "MonDesa",
       logoSrc: `${MEDIA_BASE}/partners/mondesa.png`,
-      description: "Landslide Monitoring IoT platform with sensors and backend infrastructure.",
+      description: "Landslide-monitoring IoT platform with sensors and backend infrastructure, plus a machine-learning wildfire-risk predictor (frp.mondesa.org) on SISAM environmental data.",
       highlights: [
         "ESP32 + LoRa/Wi-Fi/4G sensors with Go/Mosquitto backend.",
         "Technical partnership with CEMADEN for municipal integration."
@@ -145,63 +149,78 @@ export const Projects: React.FC = () => {
     },
     {
       id: 8,
-      name: "Colmeia (agribusiness AI agents)",
+      name: "ColmeIA",
       organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
-      description: "Multi-tenant platform of AI agents that answer farm decisions over WhatsApp for large agribusiness groups.",
+      logoSrc: "/logos/colmeia.png",
+      colorLogo: true,
+      description: "AI for farm operations: agents that bring each farm's data into the WhatsApp conversations the team already has.",
       highlights: [
         "11 Cloudflare Workers plus agent services, behind Tunnel and Access.",
         "Integrated with John Deere Operations Center, Syngenta Cropwise, Solinftec and Protheus ERP."
       ],
+      links: {
+        website: "https://colmeia.agr.br"
+      },
       type: 'work',
       group: 'mt2'
     },
     {
       id: 9,
-      name: "Dexco Production Planner",
+      name: "Dexplan (Dexco)",
       organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/dexco.svg`,
+      logoSrc: "/logos/dexplan.svg",
       description: "Production-planning platform that schedules orders against plant capacity, seller quotas and client limits.",
       highlights: [
         "Linear-programming optimizer (PuLP/CBC) with FastAPI, Celery and PostgreSQL.",
         "Drag-and-drop React planner with role-based access."
       ],
+      links: {
+        website: "https://dexplan.app"
+      },
       type: 'work',
       group: 'mt2'
     },
     {
       id: 10,
-      name: "Vizionari: forecasting for Mercedes-Benz & Gerdau",
+      name: "Vizionari",
       organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
-      description: "White-label forecasting product: demand and market forecasts moved off Shiny onto React and Cloudflare Workers.",
+      logoSrc: "/logos/vizionari.svg",
+      darkLogoSrc: "/logos/vizionari-dark.svg",
+      colorLogo: true,
+      description: "Forecasting and scenario planning with an AI agent, built as a white-label product for Mercedes-Benz and Gerdau; moved off Shiny onto React and Cloudflare Workers.",
       highlights: [
         "R forecast engines (82 models across 15 sectors for Gerdau).",
         "Asynchronous R scenario-simulation service for what-if shocks."
       ],
       links: {
-        website: "https://vizionari.ai"
+        website: "https://mt2data.com/products/vizionari/"
       },
       type: 'work',
       group: 'mt2'
     },
     {
       id: 11,
-      name: "MT2 Datalake API",
+      name: "MT2 Datalake",
       organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
+      logoSrc: "/logos/datalake.svg",
+      colorLogo: true,
       description: "OAuth2 API gateway serving a 2,487-series economic data lake to enterprise clients, by subscription.",
       highlights: [
         "Cloudflare Workers, R2 and KV, synced hourly by Airflow.",
         "Admin dashboard behind Zero Trust and a read-only data assistant."
       ],
+      links: {
+        website: "https://mt2data.com/products/datalake/"
+      },
       type: 'work',
       group: 'mt2'
     },
     {
       id: 12,
       name: "GEO Brand Monitor",
-      logoSrc: "https://geobrandmonitor.com/favicon.ico",
+      logoSrc: "/logos/geobrandmonitor.png",
+      darkLogoSrc: "/logos/geobrandmonitor-dark.png",
+      colorLogo: true,
       description: "Tracks how brands appear in AI search and chat answers, with scheduled reports.",
       highlights: [
         "FastAPI, SQLModel and PostgreSQL with pgvector; Next.js 16 frontend.",
@@ -224,7 +243,6 @@ export const Projects: React.FC = () => {
         "Secure digital portal with modern UX."
       ],
       links: {
-        github: "https://github.com/rubrion/bioexame-web-client",
         website: "https://bioexame.org"
       },
       type: 'work',
@@ -232,7 +250,7 @@ export const Projects: React.FC = () => {
     },
     {
       id: 14,
-      name: "MVM WARROOM",
+      name: "MVM War Room",
       organization: "Rubrion",
       logoSrc: `${MEDIA_BASE}/partners/mvm.png`,
       description: "Real-time TikTok Shop monitoring and analytics platform.",
@@ -240,30 +258,16 @@ export const Projects: React.FC = () => {
         "Dashboard with GMV, orders, compliance, and store health metrics.",
         "OAuth 2.0 integration for TikTok Shop BR/US with Rocket.Chat."
       ],
+      links: {
+        website: "https://mvmwarroom.io"
+      },
       type: 'work',
       group: 'rubrion'
     },
     // MonDesa Projects,
-    {
-      id: 15,
-      name: "Fire Risk Predictor",
-      organization: "MonDesa",
-      logoSrc: `${MEDIA_BASE}/partners/mondesa.png`,
-      description: "ML-based wildfire risk prediction using SISAM environmental data.",
-      highlights: [
-        "FastAPI backend with React frontend for interactive predictions.",
-        "Multi-model comparison with threshold optimization and F1 charts."
-      ],
-      links: {
-        github: "https://github.com/MonDesa/fire-risk-predictor",
-        website: "https://frp.mondesa.org"
-      },
-      type: 'work',
-      group: 'founded'
-    },
     // Work Projects,
     {
-      id: 16,
+      id: 15,
       name: "Rogues Ecosystem",
       organization: "Magical (formerly Prisma Tech)",
       logoSrc: `${MEDIA_BASE}/partners/rogues.png`,
@@ -279,7 +283,7 @@ export const Projects: React.FC = () => {
       group: 'other'
     },
     {
-      id: 17,
+      id: 16,
       name: "FinanSafe",
       organization: "Magical (formerly Prisma Tech)",
       logoSrc: `${MEDIA_BASE}/partners/finansafe.png`,
@@ -295,7 +299,7 @@ export const Projects: React.FC = () => {
       group: 'other'
     },
     {
-      id: 18,
+      id: 17,
       name: "BTG TRADER",
       organization: "BTG Pactual",
       logoSrc: `${MEDIA_BASE}/partners/btg.png`,
@@ -311,7 +315,7 @@ export const Projects: React.FC = () => {
       group: 'other'
     },
     {
-      id: 19,
+      id: 18,
       name: "Zenith Probe Tracker",
       organization: "Zenith Aerospace",
       logoSrc: `${MEDIA_BASE}/partners/zenith.png`,
@@ -321,20 +325,21 @@ export const Projects: React.FC = () => {
         "Developed for Zenith Aerospace Group."
       ],
       links: {
-        github: "https://github.com/zfrancisco-oss/probe-tracker"
+        github: "https://github.com/zenitheesc/Zenith-Monitor"
       },
       type: 'open-source',
       group: 'other'
     }
   ];
 
-  const getLogoStyle = (isDarkTheme: boolean, isWhiteLogo?: boolean) => ({
-    filter: isWhiteLogo
+  const getLogoStyle = (isDarkTheme: boolean, isWhiteLogo?: boolean, colorLogo?: boolean) => ({
+    filter: colorLogo ? 'none' : isWhiteLogo
       ? (isDarkTheme ? 'none' : 'brightness(0) opacity(0.85)')
       : (isDarkTheme ? 'brightness(0) invert(1) opacity(0.9)' : 'brightness(0) opacity(0.85)'),
     transition: 'filter 0.3s ease',
-    maxHeight: '40px',
-    maxWidth: '120px',
+    maxHeight: '36px',
+    maxWidth: '72px',
+    flexShrink: 0,
     objectFit: 'contain' as const
   });
 
@@ -380,13 +385,13 @@ export const Projects: React.FC = () => {
         >
           <CardContent sx={{ p: 2, flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
             {/* Header */}
-            <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', mb: 2 }}>
-              <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
+            <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 1.5, mb: 2 }}>
+              <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, minWidth: 0, flex: 1 }}>
                 {project.logoSrc ? (
                   <img
-                    src={project.logoSrc}
+                    src={theme.palette.mode === 'dark' && project.darkLogoSrc ? project.darkLogoSrc : project.logoSrc}
                     alt={`${project.name} logo`}
-                    style={getLogoStyle(theme.palette.mode === 'dark', project.isWhiteLogo)}
+                    style={getLogoStyle(theme.palette.mode === 'dark', project.isWhiteLogo, project.colorLogo)}
                   />
                 ) : (
                   <Box
@@ -404,8 +409,8 @@ export const Projects: React.FC = () => {
                     <lucideReact.FolderGit2 size={20} />
                   </Box>
                 )}
-                <Box>
-                  <Typography variant="h6" component="h3" sx={{ fontWeight: 600, fontSize: '1rem' }}>
+                <Box sx={{ minWidth: 0 }}>
+                  <Typography variant="h6" component="h3" sx={{ fontWeight: 600, fontSize: '1rem', lineHeight: 1.3, overflowWrap: 'anywhere' }}>
                     {project.name}
                   </Typography>
                   {project.organization && (
@@ -419,7 +424,7 @@ export const Projects: React.FC = () => {
                 label={getTypeLabel(project.type)}
                 size="small"
                 color={getTypeColor(project.type) as any}
-                sx={{ borderRadius: '4px', fontSize: '0.7rem' }}
+                sx={{ borderRadius: '4px', fontSize: '0.7rem', flexShrink: 0 }}
               />
             </Box>
 

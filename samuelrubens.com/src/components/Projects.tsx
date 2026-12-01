@@ -10,6 +10,10 @@ interface Project {
   organizationUrl?: string;
   logoSrc?: string;
   isWhiteLogo?: boolean;
+  /** Brand colours kept (no monochrome filter). */
+  colorLogo?: boolean;
+  /** A version of the logo for the dark theme. */
+  darkLogoSrc?: string;
   description: string;
   highlights: string[];
   links?: {
@@ -47,7 +51,7 @@ export const Projects: React.FC = () => {
       id: 2,
       name: "MonDesa",
       logoSrc: `${MEDIA_BASE}/partners/mondesa.png`,
-      description: "Plataforma IoT de Monitoramento de Deslizamentos com sensores e backend.",
+      description: "Plataforma IoT de Monitoramento de Deslizamentos com sensores e backend, além de um preditor de risco de incêndio com machine learning (frp.mondesa.org) sobre dados ambientais do SISAM.",
       highlights: [
         "Sensores ESP32 + LoRa/Wi-Fi/4G com backend Go/Mosquitto.",
         "Parceria técnica com CEMADEN para integração municipal."
@@ -145,63 +149,78 @@ export const Projects: React.FC = () => {
     },
     {
       id: 8,
-      name: "Colmeia (agentes de IA para o agronegócio)",
+      name: "ColmeIA",
       organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
-      description: "Plataforma multi-tenant de agentes de IA que respondem decisões da fazenda pelo WhatsApp para grandes grupos do agronegócio.",
+      logoSrc: "/logos/colmeia.png",
+      colorLogo: true,
+      description: "IA para operações agrícolas: agentes que levam os dados de cada fazenda para as conversas de WhatsApp que a equipe já tem.",
       highlights: [
         "11 Cloudflare Workers e serviços de agentes, atrás de Tunnel e Access.",
         "Integrada ao John Deere Operations Center, Syngenta Cropwise, Solinftec e ERP Protheus."
       ],
+      links: {
+        website: "https://colmeia.agr.br"
+      },
       type: 'work',
       group: 'mt2'
     },
     {
       id: 9,
-      name: "Planejador de Produção Dexco",
+      name: "Dexplan (Dexco)",
       organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/dexco.svg`,
+      logoSrc: "/logos/dexplan.svg",
       description: "Plataforma de planejamento de produção que agenda pedidos respeitando capacidade da fábrica, cotas de vendedores e limites de clientes.",
       highlights: [
         "Otimizador de programação linear (PuLP/CBC) com FastAPI, Celery e PostgreSQL.",
         "Planejador em React com arrastar e soltar e acesso por perfil."
       ],
+      links: {
+        website: "https://dexplan.app"
+      },
       type: 'work',
       group: 'mt2'
     },
     {
       id: 10,
-      name: "Vizionari: previsão para Mercedes-Benz e Gerdau",
+      name: "Vizionari",
       organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
-      description: "Produto white-label de previsão: previsões de demanda e de mercado migradas do Shiny para React e Cloudflare Workers.",
+      logoSrc: "/logos/vizionari.svg",
+      darkLogoSrc: "/logos/vizionari-dark.svg",
+      colorLogo: true,
+      description: "Previsão e simulação de cenários com um agente de IA, feito como produto white-label para Mercedes-Benz e Gerdau; migrado do Shiny para React e Cloudflare Workers.",
       highlights: [
         "Motores de previsão em R (82 modelos em 15 setores para a Gerdau).",
         "Serviço assíncrono em R para simular cenários de choque."
       ],
       links: {
-        website: "https://vizionari.ai"
+        website: "https://mt2data.com/products/vizionari/"
       },
       type: 'work',
       group: 'mt2'
     },
     {
       id: 11,
-      name: "MT2 Datalake API",
+      name: "MT2 Datalake",
       organization: "MT2 Data",
-      logoSrc: `${MEDIA_BASE}/partners/mt2data.png`,
+      logoSrc: "/logos/datalake.svg",
+      colorLogo: true,
       description: "Gateway de API com OAuth2 que entrega a clientes corporativos um data lake de 2.487 séries econômicas, por assinatura.",
       highlights: [
         "Cloudflare Workers, R2 e KV, sincronizados de hora em hora pelo Airflow.",
         "Painel admin atrás de Zero Trust e assistente de dados somente leitura."
       ],
+      links: {
+        website: "https://mt2data.com/products/datalake/"
+      },
       type: 'work',
       group: 'mt2'
     },
     {
       id: 12,
       name: "GEO Brand Monitor",
-      logoSrc: "https://geobrandmonitor.com/favicon.ico",
+      logoSrc: "/logos/geobrandmonitor.png",
+      darkLogoSrc: "/logos/geobrandmonitor-dark.png",
+      colorLogo: true,
       description: "Monitora como as marcas aparecem nas respostas de buscas e chats com IA, com relatórios agendados.",
       highlights: [
         "FastAPI, SQLModel e PostgreSQL com pgvector; frontend em Next.js 16.",
@@ -224,7 +243,6 @@ export const Projects: React.FC = () => {
         "Portal digital seguro com UX moderna."
       ],
       links: {
-        github: "https://github.com/rubrion/bioexame-web-client",
         website: "https://bioexame.org"
       },
       type: 'work',
@@ -232,7 +250,7 @@ export const Projects: React.FC = () => {
     },
     {
       id: 14,
-      name: "MVM WARROOM",
+      name: "MVM War Room",
       organization: "Rubrion",
       logoSrc: `${MEDIA_BASE}/partners/mvm.png`,
       description: "Plataforma de monitoramento e analytics em tempo real para TikTok Shop.",
@@ -240,30 +258,16 @@ export const Projects: React.FC = () => {
         "Dashboard com GMV, pedidos, compliance e métricas de saúde da loja.",
         "Integração OAuth 2.0 para TikTok Shop BR/US com Rocket.Chat."
       ],
+      links: {
+        website: "https://mvmwarroom.io"
+      },
       type: 'work',
       group: 'rubrion'
     },
     // MonDesa Projects,
-    {
-      id: 15,
-      name: "Fire Risk Predictor",
-      organization: "MonDesa",
-      logoSrc: `${MEDIA_BASE}/partners/mondesa.png`,
-      description: "Predição de risco de incêndio com ML usando dados ambientais do SISAM.",
-      highlights: [
-        "Backend FastAPI com frontend React para predições interativas.",
-        "Comparação multi-modelo com otimização de threshold e gráficos F1."
-      ],
-      links: {
-        github: "https://github.com/MonDesa/fire-risk-predictor",
-        website: "https://frp.mondesa.org"
-      },
-      type: 'work',
-      group: 'founded'
-    },
     // Work Projects,
     {
-      id: 16,
+      id: 15,
       name: "Rogues Ecosystem",
       organization: "Magical (antiga Prisma Tech)",
       logoSrc: `${MEDIA_BASE}/partners/rogues.png`,
@@ -279,7 +283,7 @@ export const Projects: React.FC = () => {
       group: 'other'
     },
     {
-      id: 17,
+      id: 16,
       name: "FinanSafe",
       organization: "Magical (antiga Prisma Tech)",
       logoSrc: `${MEDIA_BASE}/partners/finansafe.png`,
@@ -295,7 +299,7 @@ export const Projects: React.FC = () => {
       group: 'other'
     },
     {
-      id: 18,
+      id: 17,
       name: "BTG TRADER",
       organization: "BTG Pactual",
       logoSrc: `${MEDIA_BASE}/partners/btg.png`,
@@ -311,7 +315,7 @@ export const Projects: React.FC = () => {
       group: 'other'
     },
     {
-      id: 19,
+      id: 18,
       name: "Zenith Probe Tracker",
       organization: "Zenith Aerospace",
       logoSrc: `${MEDIA_BASE}/partners/zenith.png`,
@@ -321,20 +325,21 @@ export const Projects: React.FC = () => {
         "Desenvolvido para o Zenith Aerospace Group."
       ],
       links: {
-        github: "https://github.com/zfrancisco-oss/probe-tracker"
+        github: "https://github.com/zenitheesc/Zenith-Monitor"
       },
       type: 'open-source',
       group: 'other'
     }
   ];
 
-  const getLogoStyle = (isDarkTheme: boolean, isWhiteLogo?: boolean) => ({
-    filter: isWhiteLogo
+  const getLogoStyle = (isDarkTheme: boolean, isWhiteLogo?: boolean, colorLogo?: boolean) => ({
+    filter: colorLogo ? 'none' : isWhiteLogo
       ? (isDarkTheme ? 'none' : 'brightness(0) opacity(0.85)')
       : (isDarkTheme ? 'brightness(0) invert(1) opacity(0.9)' : 'brightness(0) opacity(0.85)'),
     transition: 'filter 0.3s ease',
-    maxHeight: '40px',
-    maxWidth: '120px',
+    maxHeight: '36px',
+    maxWidth: '72px',
+    flexShrink: 0,
     objectFit: 'contain' as const
   });
 
@@ -380,13 +385,13 @@ export const Projects: React.FC = () => {
         >
           <CardContent sx={{ p: 2, flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
             {/* Header */}
-            <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', mb: 2 }}>
-              <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
+            <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 1.5, mb: 2 }}>
+              <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, minWidth: 0, flex: 1 }}>
                 {project.logoSrc ? (
                   <img
-                    src={project.logoSrc}
+                    src={theme.palette.mode === 'dark' && project.darkLogoSrc ? project.darkLogoSrc : project.logoSrc}
                     alt={`${project.name} logo`}
-                    style={getLogoStyle(theme.palette.mode === 'dark', project.isWhiteLogo)}
+                    style={getLogoStyle(theme.palette.mode === 'dark', project.isWhiteLogo, project.colorLogo)}
                   />
                 ) : (
                   <Box
@@ -404,8 +409,8 @@ export const Projects: React.FC = () => {
                     <lucideReact.FolderGit2 size={20} />
                   </Box>
                 )}
-                <Box>
-                  <Typography variant="h6" component="h3" sx={{ fontWeight: 600, fontSize: '1rem' }}>
+                <Box sx={{ minWidth: 0 }}>
+                  <Typography variant="h6" component="h3" sx={{ fontWeight: 600, fontSize: '1rem', lineHeight: 1.3, overflowWrap: 'anywhere' }}>
                     {project.name}
                   </Typography>
                   {project.organization && (
@@ -419,7 +424,7 @@ export const Projects: React.FC = () => {
                 label={getTypeLabel(project.type)}
                 size="small"
                 color={getTypeColor(project.type) as any}
-                sx={{ borderRadius: '4px', fontSize: '0.7rem' }}
+                sx={{ borderRadius: '4px', fontSize: '0.7rem', flexShrink: 0 }}
               />
             </Box>
 
