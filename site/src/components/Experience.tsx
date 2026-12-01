@@ -38,7 +38,7 @@ export const Experience: React.FC = () => {
       period: t({ en: "Oct 2024 - Present", pt: "Out 2024 - Presente" }),
       duration: "",
       location: "São Paulo",
-      description: t({ en: "Rubry (AI agent platform and apps), open-source agent libraries on npm, and SaaS on Cloudflare: EdgeLetter, CurriClean, Gestus.", pt: "Rubry (plataforma de agentes de IA e apps), bibliotecas open source de agentes no npm e SaaS na Cloudflare: EdgeLetter, CurriClean, Gestus." })
+      description: t({ en: "Rubry (AI agent platform and apps), open-source agent libraries on npm, and SaaS on Cloudflare: EdgeLetter, CurriClean, Gestus, Barbearia Plus, Tattoo Plus.", pt: "Rubry (plataforma de agentes de IA e apps), bibliotecas open source de agentes no npm e SaaS na Cloudflare: EdgeLetter, CurriClean, Gestus, Barbearia Plus, Tattoo Plus." })
     },
     {
       id: 2,

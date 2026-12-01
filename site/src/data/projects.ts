@@ -29,7 +29,7 @@ export interface Project {
 
 const MEDIA = 'https://media.rubenszinho.dev';
 
-export const featured = ["rubry", "colmeia", "dexplan", "vizionari", "edgeletter", "curriclean", "gestus", "geo-brand-monitor"];
+export const featured = ["rubry", "colmeia", "dexplan", "vizionari", "edgeletter", "curriclean", "gestus", "barbearia-plus", "tattoo-plus", "geo-brand-monitor"];
 
 export const projects: Project[] = [
   {
@@ -41,8 +41,8 @@ export const projects: Project[] = [
       pt: "Estúdio de software: software e agentes de IA sob medida na infraestrutura do cliente, além de SaaS próprios e bibliotecas open source.",
     },
     highlights: {
-      en: ["Rubry agent platform, EdgeLetter, CurriClean and Gestus, all on Cloudflare.", "Open-source agent libraries published on npm."],
-      pt: ["Plataforma de agentes Rubry, EdgeLetter, CurriClean e Gestus, todos na Cloudflare.", "Bibliotecas open source de agentes publicadas no npm."],
+      en: ["Rubry agent platform, EdgeLetter, CurriClean, Gestus, Barbearia Plus and Tattoo Plus, all on Cloudflare.", "Open-source agent libraries published on npm."],
+      pt: ["Plataforma de agentes Rubry, EdgeLetter, CurriClean, Gestus, Barbearia Plus e Tattoo Plus, todos na Cloudflare.", "Bibliotecas open source de agentes publicadas no npm."],
     },
     role: {en: "Founder", pt: "Fundador"},
     stack: ["Cloudflare Workers", "Astro", "TypeScript"],
@@ -169,6 +169,48 @@ export const projects: Project[] = [
     type: 'work',
     group: 'rubrion',
     image: "gestus",
+  },
+  {
+    slug: "barbearia-plus",
+    name: { en: "Barbearia Plus", pt: "Barbearia Plus" },
+    organization: { en: "Rubrion Plus", pt: "Rubrion Plus" },
+    logoSrc: "/logos/barbearia-plus.svg",
+    colorLogo: true,
+    description: {
+      en: "Online booking, walk-in queue and finances for barbershops, with no commission per cut. One Worker serves every niche of the Rubrion Plus family.",
+      pt: "Agenda online, fila por ordem de chegada e finanças para barbearias, sem comissão por corte. Um só Worker atende todos os nichos da família Rubrion Plus.",
+    },
+    highlights: {
+      en: ["Booking page at the shop's own link, a WhatsApp attendant that books times, Google Calendar sync and a walk-in queue checked by location.", "Payments, tips, commissions and chair rent per professional, finance reports and CSV; Pro plan through Asaas."],
+      pt: ["Página de agendamento no link da própria loja, atendente no WhatsApp que marca horários, sincronia com Google Agenda e fila por ordem de chegada conferida pela localização.", "Recebimentos, gorjetas, comissões e aluguel de cadeira por profissional, relatórios financeiros e CSV; plano Pro pelo Asaas."],
+    },
+    role: { en: "Built it end to end", pt: "Construí de ponta a ponta" },
+    stack: ["Astro", "React", "Cloudflare Workers", "D1", "Durable Objects", "Drizzle", "Asaas", "Capacitor"],
+    links: { website: "https://barbearia.plus" },
+    type: 'work',
+    group: 'rubrion',
+    image: "barbearia-plus",
+  },
+  {
+    slug: "tattoo-plus",
+    name: { en: "Tattoo Plus", pt: "Tattoo Plus" },
+    organization: { en: "Rubrion Plus", pt: "Rubrion Plus" },
+    logoSrc: "/logos/tattoo-plus.svg",
+    colorLogo: true,
+    description: {
+      en: "Booking and finances for tattoo studios, with Pix deposits that go straight to the studio: the session is held until the deposit arrives.",
+      pt: "Agenda e finanças para estúdios de tatuagem, com sinal via Pix direto para o estúdio: a sessão fica reservada até o sinal chegar.",
+    },
+    highlights: {
+      en: ["Pix deposit (BR Code with the exact amount, no payment provider or fee); unpaid holds expire and free the time.", "Booking page at the shop's own link, a WhatsApp attendant that books times, Google Calendar sync and a walk-in queue checked by location."],
+      pt: ["Sinal via Pix (BR Code com o valor exato, sem intermediário nem taxa); reservas não pagas expiram e liberam o horário.", "Página de agendamento no link da própria loja, atendente no WhatsApp que marca horários, sincronia com Google Agenda e fila por ordem de chegada conferida pela localização."],
+    },
+    role: { en: "Built it end to end", pt: "Construí de ponta a ponta" },
+    stack: ["Astro", "React", "Cloudflare Workers", "D1", "Durable Objects", "Drizzle", "Asaas", "Capacitor"],
+    links: { website: "https://tattoo.plus" },
+    type: 'work',
+    group: 'rubrion',
+    image: "tattoo-plus",
   },
   {
     slug: "colmeia",
