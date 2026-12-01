@@ -21,7 +21,6 @@ import {
   SiPostgresql,
   SiPython,
   SiR,
-  SiRailway,
   SiReact,
   SiTailwindcss,
   SiTerraform,
@@ -66,7 +65,7 @@ export const Skills: React.FC = () => {
         { name: 'NestJS', icon: <SiNestjs size={iconSize} color={iconColor} /> },
         { name: 'Celery', icon: <SiCelery size={iconSize} color={iconColor} /> },
         { name: 'Mastra', icon: <SmartToy sx={{ fontSize: iconSize, color: iconColor }} /> },
-        { name: 'Workers AI', icon: <SiCloudflare size={iconSize} color={iconColor} /> },
+        { name: 'PostgreSQL', icon: <SiPostgresql size={iconSize} color={iconColor} /> },
       ]
     },
     {
@@ -83,7 +82,6 @@ export const Skills: React.FC = () => {
     {
       title: t({ en: "Platform & DevOps", pt: "Plataforma e DevOps" }),
       skills: [
-        { name: 'Cloudflare Workers', icon: <SiCloudflare size={iconSize} color={iconColor} /> },
         { name: 'Docker', icon: <SiDocker size={iconSize} color={iconColor} /> },
         { name: 'Kubernetes', icon: <SiKubernetes size={iconSize} color={iconColor} /> },
         { name: 'Terraform', icon: <SiTerraform size={iconSize} color={iconColor} /> },
@@ -93,10 +91,10 @@ export const Skills: React.FC = () => {
     {
       title: t({ en: "Cloud", pt: "Nuvem" }),
       skills: [
-        { name: 'Railway', icon: <SiRailway size={iconSize} color={iconColor} /> },
+        { name: 'AWS', icon: <SiAmazon size={iconSize} color={iconColor} /> },
+        { name: 'Cloudflare', icon: <SiCloudflare size={iconSize} color={iconColor} /> },
         { name: 'Google Cloud', icon: <SiGooglecloud size={iconSize} color={iconColor} /> },
         { name: 'Azure', icon: <CloudQueue sx={{ fontSize: iconSize, color: iconColor }} /> },
-        { name: 'AWS', icon: <SiAmazon size={iconSize} color={iconColor} /> },
       ]
     }
   ];

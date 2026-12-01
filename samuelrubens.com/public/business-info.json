@@ -2,8 +2,8 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Samuel Rubens",
-  "jobTitle": "Engenheiro de Plataforma & Desenvolvedor Full-Stack",
-  "description": "Engenheiro de Plataforma e Desenvolvedor Full-Stack especializado em microsserviços com deployment serverless acessível. Fundador da Rubrion & MonDesa.",
+  "jobTitle": "Engenheiro de Software Sênior",
+  "description": "Samuel Rubens, Engenheiro de Software Sênior: plataformas, sistemas de dados e agentes de IA para grandes empresas, da arquitetura à produção. Fundador da Rubrion.",
   "url": "https://samuelrubens.com",
   "image": "https://samuelrubens.com/me.png",
   "sameAs": [
@@ -39,7 +39,7 @@
     {
       "@type": "Organization",
       "name": "Rubrion",
-      "description": "Cooperativa de Engenharia de Plataforma",
+      "description": "Estúdio de software",
       "url": "https://github.com/Rubrion",
       "foundingDate": "2024-11",
       "founder": {
@@ -60,16 +60,15 @@
     }
   ],
   "knowsAbout": [
-    "Engenharia de Plataforma",
+    "Engenharia de Software",
     "Desenvolvimento Full-Stack", 
     "Arquitetura de Microsserviços",
-    "Deployment Serverless",
+    "Plataformas de Dados",
     "Programação Go",
     "TypeScript",
     "React",
     "Kubernetes",
     "Railway",
-    "NeonDB",
     "Cloudflare",
     "Desenvolvimento IoT",
     "ESP32",
@@ -94,7 +93,7 @@
   ],
   "seeks": {
     "@type": "Demand",
-    "name": "Projetos de Engenharia de Plataforma & Desenvolvimento Full-Stack",
-    "description": "Buscando oportunidades em engenharia de plataforma, arquitetura de microsserviços e modelos de desenvolvimento cooperativo"
+    "name": "Projetos de engenharia de software",
+    "description": "Plataformas, sistemas de dados e agentes de IA, da arquitetura à produção."
   }
 }

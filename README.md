@@ -4,11 +4,11 @@
 
 # Samuel Rubens
 
-### Senior Software Engineer | FullStack & SRE
+### Senior Software Engineer
 
 ### Founder @ [Rubrion](https://rubrion.ai) & [MonDesa](https://mondesa.org)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=FF0040&center=true&vCenter=true&width=500&lines=Site+Reliability+Engineering+(SRE);DevOps+%26+Cloud+Architecture;Serverless+%3E+Initial+Overscaling;Bridging+App+Logic+%26+Infra;Simplicity+by+Design" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=FF0040&center=true&vCenter=true&width=500&lines=Platforms+and+data+systems;AI+agents+for+real+operations;From+architecture+to+production;Founder+of+Rubrion" alt="Typing SVG" />
 
 <br/>
 
@@ -16,13 +16,14 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-samuelrubens-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/samuelrubens)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp_Business-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511992562478?text=Hello%20Samuel!%20I%27m%20interested%20in%20discussing%20a%20project%20opportunity.)
 [![Email](https://img.shields.io/badge/Email-Contact-FF0040?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@rubenszinho.dev)
+[![CV](https://img.shields.io/badge/CV-PDF-444444?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/rubenszinho/cv/releases/latest/download/samuel-rubens-resume.pdf)
 [![Lattes](https://img.shields.io/badge/Currículo_Lattes-FF6B35?style=for-the-badge&logo=academia&logoColor=white)](http://lattes.cnpq.br/1985187824292077)
 
 <br/>
 
-> I am a **Senior Software Engineer** and **Technical Lead** specializing in App Full-Stack Development, **Site Reliability Engineering (SRE)**, and **DevOps**. My career focuses on bridging the gap between complex application logic and robust cloud infrastructure. 
+> I'm a **Senior Software Engineer**. I design and build complex systems from the ground up for large companies such as **Mercedes-Benz**, **Gerdau** and **Dexco**, and for large agribusiness groups: optimization engines, forecasting products, data platforms and AI agents connected to ERPs and field equipment. I take projects from architecture to production.
 >
-> I am an open source addict walking the path of simplifying projects with a **serverless approach**, avoiding initial overscaling and boilerplate to deliver impact faster.
+> I founded **[Rubrion](https://rubrion.ai)**, where I ship SaaS products and open-source agent libraries.
 
 </div>
 
@@ -33,7 +34,7 @@
 <table>
 <tr>
 <td align="center">
-<strong>Cloud Infrastructure & DevOps (SRE)</strong><br/>
+<strong>Infrastructure & DevOps</strong><br/>
 <br/>
 <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
 <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
@@ -70,19 +71,3 @@
 </table>
 
 </div>
-
-## Code layout
-
-Both sites run the same code, in `site/` (`@rubenszinho/site`):
-
-- `site/src/data/projects.ts`: every project in English and Portuguese, which ones the home carousel features, and their screenshots (`site/src/assets/projects/`).
-- `site/src/i18n.ts`: `t({ en, pt })` picks the build's language; per-domain contact details.
-- Routes: `/` (home) and `/projects/<slug>` (a page per project).
-
-`rubenszinho.dev/` (English) and `samuelrubens.com/` (Portuguese) only keep their `index.html`, `public/` and `vite.config.ts`, which sets the language. Build and deploy each one:
-
-```sh
-pnpm install
-cd rubenszinho.dev && pnpm build && npx wrangler pages deploy dist --project-name rubenszinho --branch main
-cd samuelrubens.com && pnpm build && npx wrangler pages deploy dist --project-name samuelrubens --branch main
-```

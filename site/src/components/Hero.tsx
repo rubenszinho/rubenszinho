@@ -146,8 +146,8 @@ export const Hero: React.FC = () => {
                   }}
                 >
                   {t({
-                    en: 'Senior Software Engineer building platforms and AI systems for large companies. Founder of Rubrion. Open-source enthusiast with a serverless-first approach to deliver impact faster.',
-                    pt: 'Engenheiro de Software Sênior construindo plataformas e sistemas de IA para grandes empresas. Fundador da Rubrion. Entusiasta de open source com abordagem serverless-first para entregar impacto mais rápido.',
+                    en: 'Senior Software Engineer building platforms and AI systems for large companies. Founder of Rubrion. I take projects from architecture to production, and I contribute to open source.',
+                    pt: 'Engenheiro de Software Sênior construindo plataformas e sistemas de IA para grandes empresas. Fundador da Rubrion. Levo projetos da arquitetura à produção e contribuo com open source.',
                   })}
                 </Typography>
 
