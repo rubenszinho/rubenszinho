@@ -51,8 +51,8 @@ export const Hero: React.FC = () => {
   ];
 
   const typedTexts = t({
-    en: ["Senior Software Engineer", "Platform & AI Systems", "Founder @ Rubrion & MonDesa", "Open-Source Contributor"],
-    pt: ["Engenheiro de Software Sênior", "Plataforma e Sistemas de IA", "Fundador @ Rubrion & MonDesa", "Contribuidor Open Source"],
+    en: ["Senior Software Engineer", "AI & Data Products", "Founder @ Rubrion & MonDesa", "Open-Source Contributor"],
+    pt: ["Engenheiro de Software Sênior", "Produtos de IA e Dados", "Fundador @ Rubrion & MonDesa", "Contribuidor Open Source"],
   });
 
   // Updated animation variant for pure vertical movement with larger amplitude
