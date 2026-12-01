@@ -310,7 +310,7 @@ export const projects: Project[] = [
       en: ["FastAPI, SQLModel and PostgreSQL with pgvector; Next.js 16 frontend.", "Runs on Google Cloud Run with Cloud SQL and Pub/Sub."],
       pt: ["FastAPI, SQLModel e PostgreSQL com pgvector; frontend em Next.js 16.", "Roda no Google Cloud Run com Cloud SQL e Pub/Sub."],
     },
-    role: {en: "Software engineer on the product", pt: "Engenheiro de software no produto"},
+    role: { en: "Engineering, delivery and AI search (GEO) strategy, Aug 2025 to Dec 2026", pt: "Engenharia, entrega e estratégia de busca com IA (GEO), ago 2025 a dez 2026" },
     stack: ["FastAPI", "SQLModel", "PostgreSQL", "pgvector", "Next.js", "Cloud Run", "Pub/Sub"],
     links: { website: "https://geobrandmonitor.com" },
     type: 'work',
