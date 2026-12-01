@@ -22,19 +22,11 @@ export const Education: React.FC = () => {
       degree: "Bachelor of Computer Science",
       institution: "University of São Paulo - USP",
       logoSrc: `${MEDIA_BASE}/misc/usp.png`,
-      period: "2023 - 2026",
-      description: "Computer Science at the University of São Paulo, in São Carlos, focused on distributed systems, algorithms and data structures."
+      period: "2021 - 2026",
+      description: "Transferred from Computer Engineering (2021–2023) to Computer Science after the core engineering cycle, which covered electrical circuits, computer architecture and digital systems. Focused on distributed systems, algorithms and data structures."
     },
     {
       id: 2,
-      degree: "Bachelor of Computer Engineering",
-      institution: "University of São Paulo - USP",
-      logoSrc: `${MEDIA_BASE}/misc/usp.png`,
-      period: "2021 - 2023",
-      description: "Started in Computer Engineering before transferring to Computer Science. Completed foundational courses in electrical circuits, computer architecture, and digital systems."
-    },
-    {
-      id: 3,
       degree: "Cambridge Advanced Exam (CAE)",
       institution: "Cambridge English Assessment",
       logoSrc: `${MEDIA_BASE}/partners/cambridge.png`,
