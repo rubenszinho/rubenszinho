@@ -1,77 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-  
-  <!-- Main homepage -->
-  <url>
-    <loc>https://samuelrubens.com/</loc>
-    <lastmod>2025-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://media.samuelrubens.com/personal/me.png</image:loc>
-      <image:title>Samuel Rubens - Engenheiro de Plataforma e Desenvolvedor Full-Stack</image:title>
-      <image:caption>Foto profissional de Samuel Rubens</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://samuelrubens.com/logo-rubrion.svg</image:loc>
-      <image:title>Logo Rubrion</image:title>
-      <image:caption>Logo da Cooperativa de Engenharia de Plataforma Rubrion</image:caption>
-    </image:image>
-  </url>
-  
-  <!-- Section anchors for better indexing -->
-  <url>
-    <loc>https://samuelrubens.com/#home</loc>
-    <lastmod>2025-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://samuelrubens.com/#experience</loc>
-    <lastmod>2025-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://samuelrubens.com/#projects</loc>
-    <lastmod>2025-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  
-  <url>
-    <loc>https://samuelrubens.com/#skills</loc>
-    <lastmod>2025-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  
-  <url>
-    <loc>https://samuelrubens.com/#education</loc>
-    <lastmod>2025-12-03</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://samuelrubens.com/#contact</loc>
-    <lastmod>2025-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Currículo PDF -->
-  <url>
-    <loc>https://samuelrubens.com/samuel-rubens-curriculo.pdf</loc>
-    <lastmod>2025-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://samuelrubens.com/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/rubrion</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/mondesa</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/rubry</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/agent-libraries</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/edgeletter</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/curriclean</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/gestus</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/colmeia</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/dexplan</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/vizionari</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/datalake</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/geo-brand-monitor</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/bioexame</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/mvm-war-room</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/rogues</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/finansafe</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/btg-trader</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://samuelrubens.com/projects/zenith</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>
