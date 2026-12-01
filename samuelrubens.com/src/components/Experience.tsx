@@ -62,7 +62,7 @@ export const Experience: React.FC = () => {
     },
     {
       id: 4,
-      role: "Engenheiro de Software Júnior",
+      role: "Estagiário de Engenharia de Software",
       company: "U-Get",
       logoSrc: `${MEDIA_BASE}/partners/uget.png`,
       period: "Nov 2021 - Mai 2022",
