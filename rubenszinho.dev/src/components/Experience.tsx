@@ -44,7 +44,7 @@ export const Experience: React.FC = () => {
       id: 2,
       role: "Software Engineer II",
       company: "Magical (formerly Prisma Tech)",
-      logoSrc: `${MEDIA_BASE}/partners/prismatech.png`,
+      logoSrc: "/logos/magical.png",
       period: "Jun 2024 - Aug 2025",
       duration: "1 year, 3 months",
       location: "Remote",
