@@ -48,7 +48,7 @@ export const Experience: React.FC = () => {
       period: t({ en: "Jun 2024 - Aug 2025", pt: "Jun 2024 - Ago 2025" }),
       duration: t({ en: "1 year, 3 months", pt: "1 ano e 3 meses" }),
       location: t({ en: "Remote", pt: "Remoto" }),
-      description: t({ en: "Led the gamification and integrations of the Rogues platform (on-chain staking, Web3/OAuth sign-in, Shopify); full-stack architecture for recurring payments and AI financial planning (FinanSafe).", pt: "Liderei a gamificação e as integrações da plataforma Rogues (staking on-chain, login Web3/OAuth, Shopify); arquitetura full-stack de pagamentos recorrentes e planejamento financeiro com IA (FinanSafe)." })
+      description: t({ en: "Led the gamification and integrations of the Rogues platform (on-chain staking, Matrica/OAuth sign-in, Shopify); full-stack architecture for recurring payments and AI financial planning (FinanSafe).", pt: "Liderei a gamificação e as integrações da plataforma Rogues (staking on-chain, login Matrica/OAuth, Shopify); arquitetura full-stack de pagamentos recorrentes e planejamento financeiro com IA (FinanSafe)." })
     },
     {
       id: 3,
