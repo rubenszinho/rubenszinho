@@ -28,21 +28,31 @@ export const Experience: React.FC = () => {
       period: "Aug 2025 - Present",
       duration: "",
       location: "Remote",
-      description: "Leading infrastructure modernization and industrial data platforms."
+      description: "Building data and AI products end to end for Mercedes-Benz, Gerdau, Dexco and large agribusiness groups: optimization, forecasting, data platforms and AI agents."
+    },
+    {
+      id: 6,
+      role: "Founder & Software Engineer",
+      company: "Rubrion",
+      logoSrc: "https://rubrion.ai/brand/rubrion-logo-ink.png",
+      period: "Oct 2024 - Present",
+      duration: "",
+      location: "São Paulo",
+      description: "Rubry (AI agent platform and apps), open-source agent libraries on npm, and SaaS on Cloudflare: EdgeLetter, CurriClean, Gestus."
     },
     {
       id: 2,
-      role: "Technical Lead & Senior Software Engineer",
-      company: "Prisma Tech",
+      role: "Software Engineer II",
+      company: "Magical (formerly Prisma Tech)",
       logoSrc: `${MEDIA_BASE}/partners/prismatech.png`,
       period: "Jun 2024 - Aug 2025",
       duration: "1 year, 3 months",
       location: "Remote",
-      description: "Promoted from Senior Software Engineer (Jan 2025) and Software Engineer (Jun 2024)."
+      description: "Led the architecture of hybrid Web3/OAuth sign-in and on-chain staking (Rogues); full-stack architecture for recurring payments and AI financial planning (FinanSafe)."
     },
     {
       id: 3,
-      role: "Software Engineer",
+      role: "Software Engineering Intern",
       company: "BTG Pactual",
       logoSrc: `${MEDIA_BASE}/partners/btg.png`,
       period: "Jul 2022 - Mar 2024",
@@ -52,7 +62,7 @@ export const Experience: React.FC = () => {
     },
     {
       id: 4,
-      role: "Software Engineer",
+      role: "Junior Software Engineer",
       company: "U-Get",
       logoSrc: `${MEDIA_BASE}/partners/uget.png`,
       period: "Nov 2021 - May 2022",
@@ -62,7 +72,7 @@ export const Experience: React.FC = () => {
     },
     {
       id: 5,
-      role: "Software Engineer",
+      role: "Software Developer (USP student team)",
       company: "Zenith Aerospace",
       logoSrc: `${MEDIA_BASE}/partners/zenith.png`,
       period: "Feb 2021 - Nov 2021",

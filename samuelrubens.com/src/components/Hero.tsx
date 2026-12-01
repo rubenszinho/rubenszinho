@@ -47,7 +47,7 @@ export const Hero: React.FC = () => {
       label: 'Currículo Lattes', 
       url: 'http://lattes.cnpq.br/1985187824292077' 
     },
-    { icon: <FileText size={24} />, label: 'Currículo PDF', url: '/samuel-rubens-curriculo.pdf' },
+    { icon: <FileText size={24} />, label: 'Currículo PDF', url: 'https://github.com/rubenszinho/cv/releases/latest/download/samuel-rubens-curriculo.pdf' },
   ];
 
   const typedTexts = [
@@ -147,7 +147,7 @@ export const Hero: React.FC = () => {
                   lineHeight: 1.7,
                 }}
               >
-              Engenheiro de Software Sênior e Líder Técnico especializado em Desenvolvimento Full-Stack, SRE e DevOps.
+              Engenheiro de Software Sênior construindo plataformas e sistemas de IA para grandes empresas. Fundador da Rubrion.
               Entusiasta de open source com abordagem serverless-first para entregar impacto mais rápido.
               </Typography>
 

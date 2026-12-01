@@ -47,7 +47,7 @@ export const Hero: React.FC = () => {
       label: 'Lattes CV', 
       url: 'http://lattes.cnpq.br/1985187824292077' 
     },
-    { icon: <FileText size={24} />, label: 'PDF Resume', url: '/samuel-rubens-resume.pdf' },
+    { icon: <FileText size={24} />, label: 'PDF Resume', url: 'https://github.com/rubenszinho/cv/releases/latest/download/samuel-rubens-resume.pdf' },
   ];
 
   const typedTexts = [
@@ -147,7 +147,7 @@ export const Hero: React.FC = () => {
                     lineHeight: 1.7,
                   }}
                 >
-                  Senior Software Engineer & Tech Lead specializing in Full-Stack Development, SRE, and DevOps.
+                  Senior Software Engineer building platforms and AI systems for large companies. Founder of Rubrion.
                   Open-source enthusiast with a serverless-first approach to deliver impact faster.
                 </Typography>
 

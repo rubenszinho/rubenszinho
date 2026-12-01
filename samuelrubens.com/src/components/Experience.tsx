@@ -28,21 +28,31 @@ export const Experience: React.FC = () => {
       period: "Ago 2025 - Presente",
       duration: "",
       location: "Remoto",
-      description: "Liderando modernização de infraestrutura e plataformas de dados industriais."
+      description: "Construo produtos de dados e IA de ponta a ponta para Mercedes-Benz, Gerdau, Dexco e grandes grupos do agronegócio: otimização, previsão, plataformas de dados e agentes de IA."
+    },
+    {
+      id: 6,
+      role: "Fundador e Engenheiro de Software",
+      company: "Rubrion",
+      logoSrc: "https://rubrion.ai/brand/rubrion-logo-ink.png",
+      period: "Out 2024 - Presente",
+      duration: "",
+      location: "São Paulo",
+      description: "Rubry (plataforma de agentes de IA e apps), bibliotecas open source de agentes no npm e SaaS na Cloudflare: EdgeLetter, CurriClean, Gestus."
     },
     {
       id: 2,
-      role: "Tech Lead & Engenheiro de Software Sênior",
-      company: "Prisma Tech",
+      role: "Engenheiro de Software Pleno",
+      company: "Magical (antiga Prisma Tech)",
       logoSrc: `${MEDIA_BASE}/partners/prismatech.png`,
       period: "Jun 2024 - Ago 2025",
       duration: "1 ano e 3 meses",
       location: "Remoto",
-      description: "Promovido de Engenheiro de Software Sênior (Jan 2025) e Engenheiro de Software (Jun 2024)."
+      description: "Liderei a arquitetura do login híbrido Web3/OAuth e do staking on-chain (Rogues); arquitetura full-stack de pagamentos recorrentes e planejamento financeiro com IA (FinanSafe)."
     },
     {
       id: 3,
-      role: "Engenheiro de Software",
+      role: "Estagiário de Engenharia de Software",
       company: "BTG Pactual",
       logoSrc: `${MEDIA_BASE}/partners/btg.png`,
       period: "Jul 2022 - Mar 2024",
@@ -52,7 +62,7 @@ export const Experience: React.FC = () => {
     },
     {
       id: 4,
-      role: "Engenheiro de Software",
+      role: "Engenheiro de Software Júnior",
       company: "U-Get",
       logoSrc: `${MEDIA_BASE}/partners/uget.png`,
       period: "Nov 2021 - Mai 2022",
@@ -62,7 +72,7 @@ export const Experience: React.FC = () => {
     },
     {
       id: 5,
-      role: "Engenheiro de Software",
+      role: "Desenvolvedor de Software (grupo da USP)",
       company: "Zenith Aerospace",
       logoSrc: `${MEDIA_BASE}/partners/zenith.png`,
       period: "Fev 2021 - Nov 2021",
